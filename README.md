@@ -1,6 +1,9 @@
 myrepos-config
 ======
 
+> [!NOTE]
+> While myrepos + vcsh served me well for over a decade, I've switched to a single dotfiles repo that uses GNU stow.
+
 Configuration files for myrepos
 
 Initial Setup:
